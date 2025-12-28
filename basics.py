@@ -17,6 +17,7 @@ def square_all(values):
     return [v * v for v in values]
 
 def sum_all(values):
+    """Return the sum of all the numbers in the list 'values'."""
     total = 0
     for v in values:
         total = total + v
